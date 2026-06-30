@@ -1,56 +1,160 @@
-# Welcome to your Expo app 👋
+# DailyPrint
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern AI-powered news application built with React Native and Expo, designed to deliver a clean editorial reading experience with intelligent summaries and an elegant interface inspired by premium digital publications.
 
-## Get started
+---
 
-1. Install dependencies
+## Overview
 
-   ```bash
-   npm install
-   ```
+DailyPrint reimagines the way users consume news by combining AI-generated summaries with a thoughtfully designed reading experience. The application focuses on readability, speed, and a distraction-free interface while keeping users informed through categorized news feeds and featured stories.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## Features
 
-In the output, you'll find options to open the app in a
+- Editorial-style home screen
+- AI-powered news summaries
+- Featured headline carousel
+- Category-based browsing
+- Beautiful article reader
+- Light & Dark mode support
+- Bookmark articles
+- Responsive mobile interface
+- Smooth animations using React Native Reanimated
+- Cross-platform support with Expo
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Tech Stack
 
-## Get a fresh project
+### Frontend
 
-When you're ready, run:
+- React Native
+- Expo
+- Expo Router
+- TypeScript
+- NativeWind
+
+### APIs
+
+- NewsAPI
+- Google Gemini API
+
+### Libraries
+
+- React Native Reanimated
+- React Native Gesture Handler
+- React Native SVG
+- Expo Linear Gradient
+
+---
+
+## Screenshots
+
+### Home Screen
+
+![Home](./screenshots/home.png)
+
+### Article Reader
+
+![Reader](./screenshots/reader.png)
+
+### Dark Mode
+
+![Dark Mode](./screenshots/dark-mode.png)
+
+---
+
+## Installation
+
+Clone the repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/YOUR_USERNAME/DailyPrint.git
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Navigate into the project
 
-### Other setup steps
+```bash
+cd DailyPrint
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Install dependencies
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Start the development server
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## Environment Variables
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Create a `.env` file in the project root.
+
+```env
+EXPO_PUBLIC_NEWS_API_KEY=YOUR_NEWS_API_KEY
+EXPO_PUBLIC_GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+```
+
+Never commit your `.env` file to GitHub.
+
+---
+
+## Project Structure
+
+```
+src
+├── app
+├── components
+├── constants
+├── hooks
+├── services
+├── types
+├── utils
+└── assets
+```
+
+---
+
+## Roadmap
+
+- Personalized news recommendations
+- Offline reading
+- Advanced search
+- Push notifications
+- Multi-language support
+- Reading analytics
+- Widget support
+
+---
+
+## Contributing
+
+Contributions, feature suggestions, and bug reports are welcome.
+
+If you would like to contribute:
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Commit your changes.
+4. Open a Pull Request.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+## Author
+
+**Akarsh Upadhyay**
+
+Student Developer focused on building modern web and mobile applications using React Native, TypeScript, and AI-powered technologies.
