@@ -53,15 +53,11 @@ DailyPrint reimagines the way users consume news by combining AI-generated summa
 
 ### Home Screen
 
-![Home](./screenshots/home.png)
+![Home](./screenshots/Homescreen.jpg)
 
 ### Article Reader
 
-![Reader](./screenshots/reader.png)
-
-### Dark Mode
-
-![Dark Mode](./screenshots/dark-mode.png)
+![Reader](./screenshots/Newscard.jpg)
 
 ---
 
